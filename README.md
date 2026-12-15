@@ -1,5 +1,10 @@
 # Prediksi Simultan Biaya Medis dan Lama Rawat Inap Pasien Gagal Jantung
 
+## Data dan Variabel yang Digunakan
+Data penelitian ini bersumber dari publikasi terbuka **Hospital Inpatient Discharges (SPARCS De-Identified)** yang disediakan oleh [New York State Department of Health (Health Data NY)](https://health.data.ny.gov/Health/Hospital-Inpatient-Discharges-SPARCS-De-Identified/sf4k-39ay).
+
+> **Catatan Dataset (`data/SPARCS_2024.csv`):** File dataset yang disertakan di dalam repositori ini bukan merupakan data mentah keseluruhan, melainkan **subset data tahun 2024 yang telah disaring (*filtered*)** khusus untuk catatan rawat inap pasien dengan diagnosis **gagal jantung (*heart failure*)** serta telah melalui tahap pembersihan awal untuk kebutuhan pemodelan.
+
 ## Tentang Proyek
 Gagal jantung merupakan salah satu penyebab utama rawat inap dengan beban biaya perawatan yang tinggi serta durasi rawat inap yang sangat bervariasi. Dalam praktik pemodelan data kesehatan, estimasi **biaya medis** dan **lama rawat inap** umumnya diprediksi secara terpisah, padahal keduanya saling berkaitan erat dalam proses perawatan pasien.
 
