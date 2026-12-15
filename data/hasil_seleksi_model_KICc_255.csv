@@ -1,0 +1,256 @@
+No,Jumlah_Var,Prediktor (Kode),Prediktor (Nama Fitur),Param_FullRank (p),KICc,_kicc_tie
+1,1,X1,facility_name,181,-191193.60560630614,-191193.6056
+2,1,X2,ccsr_procedure_code,31,-121791.86850008025,-121791.8685
+3,1,X3,apr_severity_of_illness_code,2,-112697.0408109982,-112697.0408
+4,1,X4,patient_disposition,16,-109784.19914376918,-109784.1991
+5,1,X5,apr_drg_code,18,-114594.59820500363,-114594.5982
+6,1,X6,apr_medical_surgical_description,2,-107946.13072404564,-107946.1307
+7,1,X7,apr_risk_of_mortality,4,-110060.08971105781,-110060.0897
+8,1,X8,hospital_county,57,-143129.6753518536,-143129.6754
+9,2,X1X2,facility_name + ccsr_procedure_code,211,-225608.06984684817,-225608.0698
+10,2,X1X3,facility_name + apr_severity_of_illness_code,182,-205939.47934392438,-205939.4793
+11,2,X1X4,facility_name + patient_disposition,196,-202850.6459542352,-202850.646
+12,2,X1X5,facility_name + apr_drg_code,198,-220615.6330321427,-220615.633
+13,2,X1X6,facility_name + apr_medical_surgical_description,182,-208267.99145424555,-208267.9915
+14,2,X1X7,facility_name + apr_risk_of_mortality,184,-203715.366244646,-203715.3662
+15,2,X1X8,facility_name + hospital_county,181,-191193.60560630626,-191193.6056
+16,2,X2X3,ccsr_procedure_code + apr_severity_of_illness_code,32,-130658.21423267935,-130658.2142
+17,2,X2X4,ccsr_procedure_code + patient_disposition,46,-132005.34952803236,-132005.3495
+18,2,X2X5,ccsr_procedure_code + apr_drg_code,48,-124685.16739965895,-124685.1674
+19,2,X2X6,ccsr_procedure_code + apr_medical_surgical_description,32,-123513.62711229744,-123513.6271
+20,2,X2X7,ccsr_procedure_code + apr_risk_of_mortality,34,-129474.07111266532,-129474.0711
+21,2,X2X8,ccsr_procedure_code + hospital_county,87,-169034.82652428735,-169034.8265
+22,2,X3X4,apr_severity_of_illness_code + patient_disposition,17,-120249.11027775137,-120249.1103
+23,2,X3X5,apr_severity_of_illness_code + apr_drg_code,19,-126385.53351926725,-126385.5335
+24,2,X3X6,apr_severity_of_illness_code + apr_medical_surgical_description,3,-119901.148177129,-119901.1482
+25,2,X3X7,apr_severity_of_illness_code + apr_risk_of_mortality,5,-114066.41870841547,-114066.4187
+26,2,X3X8,apr_severity_of_illness_code + hospital_county,58,-157244.26998701546,-157244.27
+27,2,X4X5,patient_disposition + apr_drg_code,33,-125747.2334062324,-125747.2334
+28,2,X4X6,patient_disposition + apr_medical_surgical_description,17,-118381.93643250849,-118381.9364
+29,2,X4X7,patient_disposition + apr_risk_of_mortality,19,-118017.96093435257,-118017.9609
+30,2,X4X8,patient_disposition + hospital_county,72,-153596.24525202517,-153596.2453
+31,2,X5X6,apr_drg_code + apr_medical_surgical_description,18,-114594.59820500354,-114594.5982
+32,2,X5X7,apr_drg_code + apr_risk_of_mortality,21,-124840.18607128979,-124840.1861
+33,2,X5X8,apr_drg_code + hospital_county,74,-163253.04314645464,-163253.0431
+34,2,X6X7,apr_medical_surgical_description + apr_risk_of_mortality,5,-118208.55257964505,-118208.5526
+35,2,X6X8,apr_medical_surgical_description + hospital_county,58,-154792.14152682063,-154792.1415
+36,2,X7X8,apr_risk_of_mortality + hospital_county,60,-154189.6255541531,-154189.6256
+37,3,X1X2X3,facility_name + ccsr_procedure_code + apr_severity_of_illness_code,212,-235856.907770007,-235856.9078
+38,3,X1X2X4,facility_name + ccsr_procedure_code + patient_disposition,226,-236014.46629783144,-236014.4663
+39,3,X1X2X5,facility_name + ccsr_procedure_code + apr_drg_code,228,-232529.63955238528,-232529.6396
+40,3,X1X2X6,facility_name + ccsr_procedure_code + apr_medical_surgical_description,212,-229291.9534944199,-229291.9535
+41,3,X1X2X7,facility_name + ccsr_procedure_code + apr_risk_of_mortality,214,-234882.858534794,-234882.8585
+42,3,X1X2X8,facility_name + ccsr_procedure_code + hospital_county,211,-225608.0698468481,-225608.0698
+43,3,X1X3X4,facility_name + apr_severity_of_illness_code + patient_disposition,197,-214338.65021828993,-214338.6502
+44,3,X1X3X5,facility_name + apr_severity_of_illness_code + apr_drg_code,199,-234845.1414913971,-234845.1415
+45,3,X1X3X6,facility_name + apr_severity_of_illness_code + apr_medical_surgical_description,183,-221909.50675943575,-221909.5068
+46,3,X1X3X7,facility_name + apr_severity_of_illness_code + apr_risk_of_mortality,185,-208417.99440093891,-208417.9944
+47,3,X1X3X8,facility_name + apr_severity_of_illness_code + hospital_county,182,-205939.47934392362,-205939.4793
+48,3,X1X4X5,facility_name + patient_disposition + apr_drg_code,213,-232722.76978871814,-232722.7698
+49,3,X1X4X6,facility_name + patient_disposition + apr_medical_surgical_description,197,-219823.39374304737,-219823.3937
+50,3,X1X4X7,facility_name + patient_disposition + apr_risk_of_mortality,199,-212242.6874242141,-212242.6874
+51,3,X1X4X8,facility_name + patient_disposition + hospital_county,196,-202850.64595423517,-202850.646
+52,3,X1X5X6,facility_name + apr_drg_code + apr_medical_surgical_description,198,-220615.633032142,-220615.633
+53,3,X1X5X7,facility_name + apr_drg_code + apr_risk_of_mortality,201,-233375.10745203405,-233375.1075
+54,3,X1X5X8,facility_name + apr_drg_code + hospital_county,198,-220615.63303214178,-220615.633
+55,3,X1X6X7,facility_name + apr_medical_surgical_description + apr_risk_of_mortality,185,-220645.51187693016,-220645.5119
+56,3,X1X6X8,facility_name + apr_medical_surgical_description + hospital_county,182,-208267.9914542448,-208267.9915
+57,3,X1X7X8,facility_name + apr_risk_of_mortality + hospital_county,184,-203715.36624464646,-203715.3662
+58,3,X2X3X4,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition,47,-138713.8558231542,-138713.8558
+59,3,X2X3X5,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code,49,-133162.88125377696,-133162.8813
+60,3,X2X3X6,ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description,33,-132012.94684624174,-132012.9468
+61,3,X2X3X7,ccsr_procedure_code + apr_severity_of_illness_code + apr_risk_of_mortality,35,-131843.4818495598,-131843.4818
+62,3,X2X3X8,ccsr_procedure_code + apr_severity_of_illness_code + hospital_county,88,-178833.57306796632,-178833.5731
+63,3,X2X4X5,ccsr_procedure_code + patient_disposition + apr_drg_code,63,-134978.12532091766,-134978.1253
+64,3,X2X4X6,ccsr_procedure_code + patient_disposition + apr_medical_surgical_description,47,-133699.02832709695,-133699.0283
+65,3,X2X4X7,ccsr_procedure_code + patient_disposition + apr_risk_of_mortality,49,-137798.40974255023,-137798.4097
+66,3,X2X4X8,ccsr_procedure_code + patient_disposition + hospital_county,102,-179095.3143246768,-179095.3143
+67,3,X2X5X6,ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description,48,-124685.16739965892,-124685.1674
+68,3,X2X5X7,ccsr_procedure_code + apr_drg_code + apr_risk_of_mortality,51,-132140.77854909355,-132140.7785
+69,3,X2X5X8,ccsr_procedure_code + apr_drg_code + hospital_county,104,-172966.19869350287,-172966.1987
+70,3,X2X6X7,ccsr_procedure_code + apr_medical_surgical_description + apr_risk_of_mortality,35,-131033.38699381685,-131033.387
+71,3,X2X6X8,ccsr_procedure_code + apr_medical_surgical_description + hospital_county,88,-171377.7637545734,-171377.7638
+72,3,X2X7X8,ccsr_procedure_code + apr_risk_of_mortality + hospital_county,90,-177356.85952081348,-177356.8595
+73,3,X3X4X5,apr_severity_of_illness_code + patient_disposition + apr_drg_code,34,-134586.38980343592,-134586.3898
+74,3,X3X4X6,apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description,18,-127509.95418612803,-127509.9542
+75,3,X3X4X7,apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality,20,-121547.00665639844,-121547.0067
+76,3,X3X4X8,apr_severity_of_illness_code + patient_disposition + hospital_county,73,-164654.1098681111,-164654.1099
+77,3,X3X5X6,apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description,19,-126385.53351926719,-126385.5335
+78,3,X3X5X7,apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality,22,-127791.35607336818,-127791.3561
+79,3,X3X5X8,apr_severity_of_illness_code + apr_drg_code + hospital_county,75,-176264.7129382532,-176264.7129
+80,3,X3X6X7,apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality,6,-121343.99925156917,-121343.9993
+81,3,X3X6X8,apr_severity_of_illness_code + apr_medical_surgical_description + hospital_county,59,-167628.4791807797,-167628.4792
+82,3,X3X7X8,apr_severity_of_illness_code + apr_risk_of_mortality + hospital_county,61,-158671.8621616587,-158671.8622
+83,3,X4X5X6,patient_disposition + apr_drg_code + apr_medical_surgical_description,33,-125747.2334062324,-125747.2334
+84,3,X4X5X7,patient_disposition + apr_drg_code + apr_risk_of_mortality,36,-133374.3362034159,-133374.3362
+85,3,X4X5X8,patient_disposition + apr_drg_code + hospital_county,89,-174426.64110012897,-174426.6411
+86,3,X4X6X7,patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,20,-126149.37116171444,-126149.3712
+87,3,X4X6X8,patient_disposition + apr_medical_surgical_description + hospital_county,73,-165211.0668509915,-165211.0669
+88,3,X4X7X8,patient_disposition + apr_risk_of_mortality + hospital_county,75,-161974.00114349514,-161974.0011
+89,3,X5X6X7,apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,21,-124840.18607128976,-124840.1861
+90,3,X5X6X8,apr_drg_code + apr_medical_surgical_description + hospital_county,74,-163253.04314645415,-163253.0431
+91,3,X5X7X8,apr_drg_code + apr_risk_of_mortality + hospital_county,77,-174340.70660385332,-174340.7066
+92,3,X6X7X8,apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,61,-165586.0441860014,-165586.0442
+93,4,X1X2X3X4,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition,227,-244058.89067309917,-244058.8907
+94,4,X1X2X3X5,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code,229,-242475.78447617975,-242475.7845
+95,4,X1X2X3X6,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description,213,-239172.68115209197,-239172.6812
+96,4,X1X2X3X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_risk_of_mortality,215,-237801.8553344916,-237801.8553
+97,4,X1X2X3X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + hospital_county,212,-235856.90777000645,-235856.9078
+98,4,X1X2X4X5,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code,243,-242947.07196836185,-242947.072
+99,4,X1X2X4X6,facility_name + ccsr_procedure_code + patient_disposition + apr_medical_surgical_description,227,-239649.8406018762,-239649.8406
+100,4,X1X2X4X7,facility_name + ccsr_procedure_code + patient_disposition + apr_risk_of_mortality,229,-243183.84015210657,-243183.8402
+101,4,X1X2X4X8,facility_name + ccsr_procedure_code + patient_disposition + hospital_county,226,-236014.4662978319,-236014.4663
+102,4,X1X2X5X6,facility_name + ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description,228,-232529.63955238505,-232529.6396
+103,4,X1X2X5X7,facility_name + ccsr_procedure_code + apr_drg_code + apr_risk_of_mortality,231,-241576.32494788067,-241576.3249
+104,4,X1X2X5X8,facility_name + ccsr_procedure_code + apr_drg_code + hospital_county,228,-232529.63955238537,-232529.6396
+105,4,X1X2X6X7,facility_name + ccsr_procedure_code + apr_medical_surgical_description + apr_risk_of_mortality,215,-238428.97061047232,-238428.9706
+106,4,X1X2X6X8,facility_name + ccsr_procedure_code + apr_medical_surgical_description + hospital_county,212,-229291.95349442086,-229291.9535
+107,4,X1X2X7X8,facility_name + ccsr_procedure_code + apr_risk_of_mortality + hospital_county,214,-234882.85853479392,-234882.8585
+108,4,X1X3X4X5,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code,214,-243494.74307230028,-243494.7431
+109,4,X1X3X4X6,facility_name + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description,198,-230251.29883269806,-230251.2988
+110,4,X1X3X4X7,facility_name + apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality,200,-216430.7530492516,-216430.753
+111,4,X1X3X4X8,facility_name + apr_severity_of_illness_code + patient_disposition + hospital_county,197,-214338.65021828958,-214338.6502
+112,4,X1X3X5X6,facility_name + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description,199,-234845.14149139728,-234845.1415
+113,4,X1X3X5X7,facility_name + apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality,202,-237215.57021727393,-237215.5702
+114,4,X1X3X5X8,facility_name + apr_severity_of_illness_code + apr_drg_code + hospital_county,199,-234845.1414913982,-234845.1415
+115,4,X1X3X6X7,facility_name + apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality,186,-224436.0291298359,-224436.0291
+116,4,X1X3X6X8,facility_name + apr_severity_of_illness_code + apr_medical_surgical_description + hospital_county,183,-221909.50675943575,-221909.5068
+117,4,X1X3X7X8,facility_name + apr_severity_of_illness_code + apr_risk_of_mortality + hospital_county,185,-208417.99440093894,-208417.9944
+118,4,X1X4X5X6,facility_name + patient_disposition + apr_drg_code + apr_medical_surgical_description,213,-232722.76978871814,-232722.7698
+119,4,X1X4X5X7,facility_name + patient_disposition + apr_drg_code + apr_risk_of_mortality,216,-242145.54461589,-242145.5446
+120,4,X1X4X5X8,facility_name + patient_disposition + apr_drg_code + hospital_county,213,-232722.76978871835,-232722.7698
+121,4,X1X4X6X7,facility_name + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,200,-229053.94502517994,-229053.945
+122,4,X1X4X6X8,facility_name + patient_disposition + apr_medical_surgical_description + hospital_county,197,-219823.39374304758,-219823.3937
+123,4,X1X4X7X8,facility_name + patient_disposition + apr_risk_of_mortality + hospital_county,199,-212242.68742421432,-212242.6874
+124,4,X1X5X6X7,facility_name + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,201,-233375.10745203393,-233375.1075
+125,4,X1X5X6X8,facility_name + apr_drg_code + apr_medical_surgical_description + hospital_county,198,-220615.63303214152,-220615.633
+126,4,X1X5X7X8,facility_name + apr_drg_code + apr_risk_of_mortality + hospital_county,201,-233375.10745203396,-233375.1075
+127,4,X1X6X7X8,facility_name + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,185,-220645.51187693005,-220645.5119
+128,4,X2X3X4X5,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code,64,-141344.93361969644,-141344.9336
+129,4,X2X3X4X6,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description,48,-140102.22149239053,-140102.2215
+130,4,X2X3X4X7,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality,50,-139728.87760447062,-139728.8776
+131,4,X2X3X4X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + hospital_county,103,-186670.03754914814,-186670.0375
+132,4,X2X3X5X6,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description,49,-133162.88125377698,-133162.8813
+133,4,X2X3X5X7,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality,52,-134341.4653678667,-134341.4654
+134,4,X2X3X5X8,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + hospital_county,105,-182401.40771485784,-182401.4077
+135,4,X2X3X6X7,ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality,36,-133223.62172611838,-133223.6217
+136,4,X2X3X6X8,ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description + hospital_county,89,-180796.94343188158,-180796.9434
+137,4,X2X3X7X8,ccsr_procedure_code + apr_severity_of_illness_code + apr_risk_of_mortality + hospital_county,91,-180125.2309736196,-180125.231
+138,4,X2X4X5X6,ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description,63,-134978.12532091766,-134978.1253
+139,4,X2X4X5X7,ccsr_procedure_code + patient_disposition + apr_drg_code + apr_risk_of_mortality,66,-140558.4727602671,-140558.4728
+140,4,X2X4X5X8,ccsr_procedure_code + patient_disposition + apr_drg_code + hospital_county,119,-183135.0911984263,-183135.0912
+141,4,X2X4X6X7,ccsr_procedure_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,50,-139364.53225383427,-139364.5323
+142,4,X2X4X6X8,ccsr_procedure_code + patient_disposition + apr_medical_surgical_description + hospital_county,103,-181422.69223214634,-181422.6922
+143,4,X2X4X7X8,ccsr_procedure_code + patient_disposition + apr_risk_of_mortality + hospital_county,105,-185453.62438067788,-185453.6244
+144,4,X2X5X6X7,ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,51,-132140.77854909364,-132140.7785
+145,4,X2X5X6X8,ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description + hospital_county,104,-172966.19869350252,-172966.1987
+146,4,X2X5X7X8,ccsr_procedure_code + apr_drg_code + apr_risk_of_mortality + hospital_county,107,-181095.68698821822,-181095.687
+147,4,X2X6X7X8,ccsr_procedure_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,91,-179560.08543538974,-179560.0854
+148,4,X3X4X5X6,apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description,34,-134586.38980343606,-134586.3898
+149,4,X3X4X5X7,apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality,37,-135801.03325556894,-135801.0333
+150,4,X3X4X5X8,apr_severity_of_illness_code + patient_disposition + apr_drg_code + hospital_county,90,-184280.78809861044,-184280.7881
+151,4,X3X4X6X7,apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,21,-128829.30254547826,-128829.3025
+152,4,X3X4X6X8,apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + hospital_county,74,-175058.62427867646,-175058.6243
+153,4,X3X4X7X8,apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality + hospital_county,76,-165953.2352623191,-165953.2353
+154,4,X3X5X6X7,apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,22,-127791.35607336824,-127791.3561
+155,4,X3X5X6X8,apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + hospital_county,75,-176264.71293825295,-176264.7129
+156,4,X3X5X7X8,apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality + hospital_county,78,-177778.54625826827,-177778.5463
+157,4,X3X6X7X8,apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,62,-169134.74016718948,-169134.7402
+158,4,X4X5X6X7,patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,36,-133374.33620341567,-133374.3362
+159,4,X4X5X6X8,patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,89,-174426.64110012897,-174426.6411
+160,4,X4X5X7X8,patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,92,-182684.70372555664,-182684.7037
+161,4,X4X6X7X8,patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,76,-173329.89110010143,-173329.8911
+162,4,X5X6X7X8,apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,77,-174340.70660385344,-174340.7066
+163,5,X1X2X3X4X5,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code,244,-250724.04487990166,-250724.0449
+164,5,X1X2X3X4X6,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description,228,-247386.0959378162,-247386.0959
+165,5,X1X2X3X4X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality,230,-245686.99530513847,-245686.9953
+166,5,X1X2X3X4X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + hospital_county,227,-244058.89067309917,-244058.8907
+167,5,X1X2X3X5X6,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description,229,-242475.78447618015,-242475.7845
+168,5,X1X2X3X5X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality,232,-244331.22157339117,-244331.2216
+169,5,X1X2X3X5X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + hospital_county,229,-242475.7844761802,-242475.7845
+170,5,X1X2X3X6X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality,216,-241127.2569234677,-241127.2569
+171,5,X1X2X3X6X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description + hospital_county,213,-239172.6811520921,-239172.6812
+172,5,X1X2X3X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_risk_of_mortality + hospital_county,215,-237801.85533449217,-237801.8553
+173,5,X1X2X4X5X6,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description,243,-242947.0719683618,-242947.072
+174,5,X1X2X4X5X7,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code + apr_risk_of_mortality,246,-249916.955266441,-249916.9553
+175,5,X1X2X4X5X8,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code + hospital_county,243,-242947.0719683628,-242947.072
+176,5,X1X2X4X6X7,facility_name + ccsr_procedure_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,230,-246724.57842779873,-246724.5784
+177,5,X1X2X4X6X8,facility_name + ccsr_procedure_code + patient_disposition + apr_medical_surgical_description + hospital_county,227,-239649.84060187684,-239649.8406
+178,5,X1X2X4X7X8,facility_name + ccsr_procedure_code + patient_disposition + apr_risk_of_mortality + hospital_county,229,-243183.8401521061,-243183.8402
+179,5,X1X2X5X6X7,facility_name + ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,231,-241576.324947881,-241576.3249
+180,5,X1X2X5X6X8,facility_name + ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description + hospital_county,228,-232529.63955238598,-232529.6396
+181,5,X1X2X5X7X8,facility_name + ccsr_procedure_code + apr_drg_code + apr_risk_of_mortality + hospital_county,231,-241576.32494788067,-241576.3249
+182,5,X1X2X6X7X8,facility_name + ccsr_procedure_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,215,-238428.97061047165,-238428.9706
+183,5,X1X3X4X5X6,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description,214,-243494.74307229993,-243494.7431
+184,5,X1X3X4X5X7,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality,217,-245391.16344239094,-245391.1634
+185,5,X1X3X4X5X8,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code + hospital_county,214,-243494.74307229999,-243494.7431
+186,5,X1X3X4X6X7,facility_name + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,201,-232346.78882554237,-232346.7888
+187,5,X1X3X4X6X8,facility_name + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + hospital_county,198,-230251.298832698,-230251.2988
+188,5,X1X3X4X7X8,facility_name + apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality + hospital_county,200,-216430.7530492515,-216430.753
+189,5,X1X3X5X6X7,facility_name + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,202,-237215.57021727224,-237215.5702
+190,5,X1X3X5X6X8,facility_name + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + hospital_county,199,-234845.1414913968,-234845.1415
+191,5,X1X3X5X7X8,facility_name + apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality + hospital_county,202,-237215.5702172729,-237215.5702
+192,5,X1X3X6X7X8,facility_name + apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,186,-224436.02912983508,-224436.0291
+193,5,X1X4X5X6X7,facility_name + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,216,-242145.54461588996,-242145.5446
+194,5,X1X4X5X6X8,facility_name + patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,213,-232722.76978871826,-232722.7698
+195,5,X1X4X5X7X8,facility_name + patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,216,-242145.5446158901,-242145.5446
+196,5,X1X4X6X7X8,facility_name + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,200,-229053.94502517922,-229053.945
+197,5,X1X5X6X7X8,facility_name + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,201,-233375.1074520338,-233375.1075
+198,5,X2X3X4X5X6,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description,64,-141344.93361969636,-141344.9336
+199,5,X2X3X4X5X7,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality,67,-142330.82272643968,-142330.8227
+200,5,X2X3X4X5X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + hospital_county,120,-190388.34529678873,-190388.3453
+201,5,X2X3X4X6X7,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,51,-141134.41208597022,-141134.4121
+202,5,X2X3X4X6X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + hospital_county,104,-188678.9805844242,-188678.9806
+203,5,X2X3X4X7X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality + hospital_county,106,-187771.72559856594,-187771.7256
+204,5,X2X3X5X6X7,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,52,-134341.46536786677,-134341.4654
+205,5,X2X3X5X6X8,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + hospital_county,105,-182401.40771485757,-182401.4077
+206,5,X2X3X5X7X8,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality + hospital_county,108,-183685.11501166015,-183685.115
+207,5,X2X3X6X7X8,ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,92,-182120.157147821,-182120.1571
+208,5,X2X4X5X6X7,ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,66,-140558.4727602671,-140558.4728
+209,5,X2X4X5X6X8,ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,119,-183135.0911984263,-183135.0912
+210,5,X2X4X5X7X8,ccsr_procedure_code + patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,122,-189311.93103783976,-189311.931
+211,5,X2X4X6X7X8,ccsr_procedure_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,106,-187676.58305501036,-187676.5831
+212,5,X2X5X6X7X8,ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,107,-181095.68698821822,-181095.687
+213,5,X3X4X5X6X7,apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,37,-135801.03325556897,-135801.0333
+214,5,X3X4X5X6X8,apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,90,-184280.78809861062,-184280.7881
+215,5,X3X4X5X7X8,apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,93,-185557.04979225327,-185557.0498
+216,5,X3X4X6X7X8,apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,77,-176394.41390231685,-176394.4139
+217,5,X3X5X6X7X8,apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,78,-177778.54625826818,-177778.5463
+218,5,X4X5X6X7X8,patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,92,-182684.7037255564,-182684.7037
+219,6,X1X2X3X4X5X6,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description,244,-250724.04487990166,-250724.0449
+220,6,X1X2X3X4X5X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality,247,-252260.8142805153,-252260.8143
+221,6,X1X2X3X4X5X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + hospital_county,244,-250724.044879901,-250724.0449
+222,6,X1X2X3X4X6X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality,231,-249024.45338298634,-249024.4534
+223,6,X1X2X3X4X6X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + hospital_county,228,-247386.09593781558,-247386.0959
+224,6,X1X2X3X4X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_risk_of_mortality + hospital_county,230,-245686.99530513838,-245686.9953
+225,6,X1X2X3X5X6X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,232,-244331.22157339088,-244331.2216
+226,6,X1X2X3X5X6X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + hospital_county,229,-242475.78447617998,-242475.7845
+227,6,X1X2X3X5X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_risk_of_mortality + hospital_county,232,-244331.22157339077,-244331.2216
+228,6,X1X2X3X6X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,216,-241127.2569234684,-241127.2569
+229,6,X1X2X4X5X6X7,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,246,-249916.955266441,-249916.9553
+230,6,X1X2X4X5X6X8,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,243,-242947.07196836214,-242947.072
+231,6,X1X2X4X5X7X8,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,246,-249916.9552664407,-249916.9553
+232,6,X1X2X4X6X7X8,facility_name + ccsr_procedure_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,230,-246724.5784277988,-246724.5784
+233,6,X1X2X5X6X7X8,facility_name + ccsr_procedure_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,231,-241576.3249478812,-241576.3249
+234,6,X1X3X4X5X6X7,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,217,-245391.1634423909,-245391.1634
+235,6,X1X3X4X5X6X8,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,214,-243494.74307229993,-243494.7431
+236,6,X1X3X4X5X7X8,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,217,-245391.16344239117,-245391.1634
+237,6,X1X3X4X6X7X8,facility_name + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,201,-232346.78882554302,-232346.7888
+238,6,X1X3X5X6X7X8,facility_name + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,202,-237215.57021727297,-237215.5702
+239,6,X1X4X5X6X7X8,facility_name + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,216,-242145.5446158905,-242145.5446
+240,6,X2X3X4X5X6X7,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,67,-142330.8227264397,-142330.8227
+241,6,X2X3X4X5X6X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,120,-190388.34529678844,-190388.3453
+242,6,X2X3X4X5X7X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,123,-191459.7300724761,-191459.7301
+243,6,X2X3X4X6X7X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,107,-189804.76776039656,-189804.7678
+244,6,X2X3X5X6X7X8,ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,108,-183685.11501166067,-183685.115
+245,6,X2X4X5X6X7X8,ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,122,-189311.93103783976,-189311.931
+246,6,X3X4X5X6X7X8,apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,93,-185557.04979225277,-185557.0498
+247,7,X1X2X3X4X5X6X7,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality,247,-252260.81428051562,-252260.8143
+248,7,X1X2X3X4X5X6X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + hospital_county,244,-250724.04487990186,-250724.0449
+249,7,X1X2X3X4X5X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_risk_of_mortality + hospital_county,247,-252260.8142805152,-252260.8143
+250,7,X1X2X3X4X6X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,231,-249024.45338298584,-249024.4534
+251,7,X1X2X3X5X6X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,232,-244331.2215733909,-244331.2216
+252,7,X1X2X4X5X6X7X8,facility_name + ccsr_procedure_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,246,-249916.95526644064,-249916.9553
+253,7,X1X3X4X5X6X7X8,facility_name + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,217,-245391.16344239065,-245391.1634
+254,7,X2X3X4X5X6X7X8,ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,123,-191459.7300724764,-191459.7301
+255,8,X1X2X3X4X5X6X7X8,facility_name + ccsr_procedure_code + apr_severity_of_illness_code + patient_disposition + apr_drg_code + apr_medical_surgical_description + apr_risk_of_mortality + hospital_county,247,-252260.81428051542,-252260.8143
